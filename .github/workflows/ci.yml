@@ -1,0 +1,38 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-24.04
+    strategy:
+      fail-fast: false
+      matrix:
+        package:
+          - gleam-protocols/irc
+          - gleam-protocols/ftp
+          - gleam-protocols/sftp
+          - gleam-protocols/torrent
+          - gleam-sql
+          - gleam-data
+    defaults:
+      run:
+        working-directory: ${{ matrix.package }}
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+      - uses: erlef/setup-beam@54075bcc5e249e4758d363f27d099f55d843f124 # v1.24.1
+        with:
+          otp-version: '29'
+          gleam-version: '1.19.0'
+          rebar3-version: '3.27.0'
+      - run: gleam deps download
+      - run: gleam format --check src test
+      - run: gleam check
+      - run: gleam test
+      - if: matrix.package == 'gleam-protocols/irc'
+        run: python3 test/cli_loopback.py

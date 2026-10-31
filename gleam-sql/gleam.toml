@@ -1,0 +1,13 @@
+name = "gleam_sql"
+version = "0.1.0"
+target = "erlang"
+gleam = ">= 1.19.0"
+description = "Typed SQLite queries, scoped streaming and transactions"
+licences = ["MIT"]
+
+[dependencies]
+gleam_stdlib = ">= 0.60.0 and < 2.0.0"
+esqlite = "== 0.10.0"
+
+[dev-dependencies]
+gleeunit = ">= 1.0.0 and < 2.0.0"

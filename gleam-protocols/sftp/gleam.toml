@@ -1,0 +1,12 @@
+name = "gleam_sftp"
+version = "0.1.0"
+target = "erlang"
+gleam = ">= 1.19.0"
+description = "SFTP v3 clients, confined filesystem backends and OTP SSH adapters"
+licences = ["MIT"]
+
+[dependencies]
+gleam_stdlib = ">= 0.44.0 and < 2.0.0"
+
+[dev-dependencies]
+gleeunit = ">= 1.0.0 and < 2.0.0"

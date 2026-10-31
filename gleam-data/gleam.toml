@@ -1,0 +1,20 @@
+name = "gleam_data"
+version = "0.1.0"
+description = "Deterministic structured data traversal, codecs, anonymisation and rendering"
+licences = ["MIT", "Apache-2.0"]
+target = "erlang"
+gleam = ">= 1.19.0"
+
+[erlang]
+extra_applications = ["crypto", "xmerl"]
+
+[dependencies]
+gleam_stdlib = ">= 0.60.0 and < 2.0.0"
+gleam_json = ">= 3.0.0 and < 4.0.0"
+yamerl = ">= 0.10.0 and < 1.0.0"
+tom = ">= 2.1.0 and < 3.0.0"
+gleam_time = ">= 1.11.0 and < 2.0.0"
+glqr = ">= 1.2.0 and < 2.0.0"
+
+[dev-dependencies]
+gleeunit = ">= 1.0.0 and < 2.0.0"

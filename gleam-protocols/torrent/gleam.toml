@@ -1,0 +1,12 @@
+name = "gleam_torrent"
+version = "0.1.0"
+target = "erlang"
+gleam = ">= 1.19.0"
+description = "BitTorrent primitives and metadata CLI"
+licences = ["MIT"]
+
+[dependencies]
+gleam_stdlib = ">= 0.44.0 and < 2.0.0"
+
+[dev-dependencies]
+gleeunit = ">= 1.0.0 and < 2.0.0"

@@ -1,0 +1,13 @@
+name = "gleam_ftp"
+version = "0.1.0"
+target = "erlang"
+gleam = ">= 1.19.0"
+description = "FTP and verified FTPS client, confined filesystem server and local daemon"
+licences = ["MIT"]
+
+[dependencies]
+gleam_stdlib = ">= 0.44.0 and < 2.0.0"
+tom = ">= 2.1.0 and < 3.0.0"
+
+[dev-dependencies]
+gleeunit = ">= 1.0.0 and < 2.0.0"

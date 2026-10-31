@@ -1,0 +1,27 @@
+Optional independent verification of barcodes.json
+
+Decoder dependency: github.com/makiuchi-d/gozxing v0.1.1
+This is the decoder dependency used by the original go-data/barcode package.
+
+From the gleam-data package directory:
+
+go -C test/interop run . ../fixtures/barcodes.json
+53 vectors decoded and matched across 10 formats
+
+go -C test/interop test ./...
+ok gleam-data-barcode-verifier
+
+The verifier checks decoded bytes and format. Code 128 FNC and numeric
+fixtures additionally check raw decoded codewords. Every Data Matrix fixture
+is decoded again after a data module is deliberately flipped, checking error
+correction as well as pristine-symbol interoperability.
+
+Extended Code 39 vectors enable the Go reader's extended mode. The original
+top-level Go Decode wrapper uses basic Code 39 mode and returns shift notation
+for those inputs rather than expanding it to full ASCII.
+
+Regeneration:
+gleam run -m barcode_fixture_writer
+Then rerun both optional Go commands and the three normal Gleam checks.
+
+No Go process or runtime dependency is needed by the library or gleam test.

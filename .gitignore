@@ -1,0 +1,4 @@
+build/
+erl_crash.dump
+*.beam
+.DS_Store

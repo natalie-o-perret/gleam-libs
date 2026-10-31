@@ -1,0 +1,13 @@
+name = "gleam_irc"
+version = "0.1.0"
+target = "erlang"
+gleam = ">= 1.19.0"
+description = "IRC codecs, authenticated loopback daemon, client and single-session relay"
+licences = ["MIT"]
+
+[dependencies]
+gleam_stdlib = ">= 0.44.0 and < 2.0.0"
+tom = ">= 2.1.0 and < 3.0.0"
+
+[dev-dependencies]
+gleeunit = ">= 1.0.0 and < 2.0.0"

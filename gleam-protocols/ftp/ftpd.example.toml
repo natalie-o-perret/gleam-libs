@@ -1,0 +1,15 @@
+# Keep this file private: passwords are stored in plaintext.
+# Root must already exist and be controlled by the daemon owner.
+root = "."
+
+[server]
+name = "gleam-ftp"
+listen = "127.0.0.1:2121"
+banner = "Welcome to Gleam FTP"
+welcome_message = "Logged in"
+passive_port_start = 0
+passive_port_end = 0
+
+[[users]]
+name = "local-user"
+password = "replace-this-password"
