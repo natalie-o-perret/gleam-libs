@@ -1,8 +1,8 @@
 # Gleam protocols
 
 Four independent Erlang-target Gleam packages, ported from the actual source and
-tests in [go-protocols](https://github.com/natalie-o-perret/go-protocols) at
-`b62485a284d568913ce4249df82a35f43687d8b4`. Each retains its upstream MIT notice.
+tests in [go-libs/protocols](https://github.com/natalie-o-perret/go-libs/tree/main/protocols) at
+`41c7a9bc59e52d78828d9c532d6ac5f2df86b33c`. Each retains its upstream MIT notice.
 
 This is a partial port, not a production-ready replacement. There are working
 codecs, clients, server sessions and filesystem backends, not placeholder APIs.
