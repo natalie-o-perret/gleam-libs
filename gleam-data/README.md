@@ -1,7 +1,7 @@
 # gleam_data
 
 Structured data tools for Gleam's Erlang target, ported from
-[`go-data`](https://github.com/natalie-o-perret/go-data).
+[`go-libs/data`](https://github.com/natalie-o-perret/go-libs/tree/main/data).
 Tested with Gleam 1.19 and Erlang/OTP 29. Uses OTP's `json`, `crypto` and
 `xmerl` modules. No Go runtime, subprocesses or native extensions are needed.
 

@@ -2,11 +2,11 @@
 
 Protocol, SQL, and structured-data libraries for Gleam on Erlang.
 
-Ports of [go-protocols](https://github.com/natalie-o-perret/go-protocols),
-[go-sql](https://github.com/natalie-o-perret/go-sql), and
-[go-data](https://github.com/natalie-o-perret/go-data).
+Ports of [go-libs/protocols](https://github.com/natalie-o-perret/go-libs/tree/main/protocols),
+[go-libs/sql](https://github.com/natalie-o-perret/go-libs/tree/main/sql), and
+[go-libs/data](https://github.com/natalie-o-perret/go-libs/tree/main/data).
 Gleam's native `Result`, `Option`, and collection functions replace the relevant
-parts of `go-functionalish`.
+parts of `go-libs/functionalish`.
 
 ## Packages
 
@@ -73,9 +73,9 @@ source baseline, not a claim of complete feature parity.
 
 | Source | Commit |
 | --- | --- |
-| `go-protocols` | [`b62485a`](https://github.com/natalie-o-perret/go-protocols/tree/b62485a284d568913ce4249df82a35f43687d8b4) |
-| `go-sql` | [`2d2052d`](https://github.com/natalie-o-perret/go-sql/tree/2d2052d55b2f71a4297e2119e51f9385375e22ff) |
-| `go-data` | [`592ff63`](https://github.com/natalie-o-perret/go-data/tree/592ff63ac029a23b191f46b43b43c255527c5178) |
+| `go-libs/protocols` | [`41c7a9b`](https://github.com/natalie-o-perret/go-libs/tree/41c7a9bc59e52d78828d9c532d6ac5f2df86b33c/protocols) |
+| `go-libs/sql` | [`aa5ce6d`](https://github.com/natalie-o-perret/go-libs/tree/aa5ce6dff1679c0557fa73eead310e2667cfade4/sql) |
+| `go-libs/data` | [`844b68b`](https://github.com/natalie-o-perret/go-libs/tree/844b68bfa78148c1d03ec8c675293295c2f46977/data) |
 
 ## Licence
 

@@ -1,6 +1,6 @@
 # gleam_sql
 
-A Go-to-Gleam port of [go-sql](https://github.com/natalie-o-perret/go-sql),
+A Go-to-Gleam port of [go-libs/sql](https://github.com/natalie-o-perret/go-libs/tree/main/sql),
 using native `Result`, `Option` and named column decoders. Erlang target,
 Gleam 1.19 or newer. SQLite is the supported backend, through `esqlite` 0.10.0
 (Apache-2.0). Building its bundled SQLite NIF needs a C compiler, make, rebar3
